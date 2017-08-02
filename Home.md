@@ -2,8 +2,8 @@
 
 * [このレポジトリについて](https://github.com/wbap/lis2017/blob/develop/README.md)
 * [用語集](ProjectDictionary)
-* [アーキテクチャの概要](Architecture.md)
-* [開発環境の構築手順](DevelopEnvironmentManual.md)
-* [プログラムの起動手順](LaunchManual.md)
-* [ハッカソンにおける変更箇所](ChangeScope.md)
-* [FAQ](FAQ.md)
+* [アーキテクチャの概要](Architecture)
+* [開発環境の構築手順](DevelopEnvironmentManual)
+* [プログラムの起動手順](LaunchManual)
+* [ハッカソンにおける変更箇所](ChangeScope)
+* [FAQ](FAQ)
