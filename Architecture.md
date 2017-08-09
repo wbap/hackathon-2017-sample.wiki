@@ -1,9 +1,12 @@
 # アーキテクチャの概要
 2017年版LIS（以降LIS2017）のアーキテクチャはオリジナルのLIS（以降レガシー）とは大きく異なります。レガシーではPythonスクリプトとして実行可能なWebsocketのサーバに対しUnityから接続し通信を行い、Pythonスクリプト内で初期化したDQNのエージェントが学習・実行される仕組みになっていました。LIS2017ではエージェントのモデルの複雑化に伴いBriCAコア、BriCA言語などが統合され、通信方式が一新されました。
 
-LIS2017に含まれるソフトウェア要素は以下の通りです。
-- Unity
-- Python
+LIS2017に構成は以下のようになっています：
+- [Unity](#Unity)
+  - [Agent](#Agent)
+  - [Task](#Task)
+  - [Environment](#Environment)
+- [Python](#Python)
   - Cognitive (認知アーキテクチャ定義)
   - ML (認知アーキテクチャ要素実装)
 
