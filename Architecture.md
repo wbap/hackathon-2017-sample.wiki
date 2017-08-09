@@ -49,3 +49,17 @@ TaskはAgentをメンバ変数として持っており必要に応じて
 
 ### Environment
 Environmentではタスクの実行や分岐などを行います。Success()/Failure()メソッドの返り値を元に成功・失敗回数を保持しそれらの値をDone(int, int)に渡して真が返った場合にNext()で定義されたシーンに切り替えます。
+
+
+## Python
+### CherryPy
+HTTPサーバはCherryPyを用いて実装されています。
+
+### BriCA1
+認知アーキテクチャの実行にはBriCA1を用います。
+
+### Cognitive
+Cognitiveモジュール内では認知アーキテクチャの各要素が定義されています。
+
+### ML
+認知アーキテクチャの要素の実装となる機械学習アルゴリズムが含まれています。
