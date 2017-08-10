@@ -55,14 +55,24 @@ Environmentではタスクの実行や分岐などを行います。Success()/Fa
 
 
 ## Python
+### Cognitive
+Cognitiveモジュール内では認知アーキテクチャの各要素が定義されており、BriCAに対応したComponentを定義するmodels、WBRA定義ファイルに基いてエージェントを組み上げるinterpreter、組み上がったAgentに対して学習や実行などの動作を発行するserviceという三つに分割されています。
+
+modelsの中には今回のWBRAで必要となる要素がBriCAのComponentとして定義されています。
+
+- VVCComponent 腹側視覚野のモデル、内部にCNNを用いた特徴抽出器を持つ
+- BGComponent 大脳基底核のモデル、内部にQ-Networkを持つ
+- UBComponent 海馬のモデル、内部にExperienceを持つ　注： Umataro Box (アトムの開発者で海馬の研究者でも合った天満午太郎より)
+- FLComponent 前頭葉のモデル、アクションと報酬の制御を行う
+
+これらの結合などの定義は[WBRAの定義ファイル](https://github.com/wbap/lis2017/blob/develop/agent/config/WholeBrainReferenceArchitecture.json)に書かれており、interpreterに記述されたBriCA言語インタプリタを用いて実体化されます。
+
+### ML
+認知アーキテクチャの要素の実装となる機械学習アルゴリズムが含まれています。
+
+## 外部ライブラリ
 ### CherryPy
 HTTPサーバはCherryPyを用いて実装されています。
 
 ### BriCA1
 認知アーキテクチャの実行にはBriCA1を用います。
-
-### Cognitive
-Cognitiveモジュール内では認知アーキテクチャの各要素が定義されています。
-
-### ML
-認知アーキテクチャの要素の実装となる機械学習アルゴリズムが含まれています。
