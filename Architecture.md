@@ -9,6 +9,9 @@ LIS2017に構成は以下のようになっています：
 - [Python](#python)
   - [Cognitive](#cognitive) (認知アーキテクチャ定義)
   - [ML](#ml) (認知アーキテクチャ要素実装)
+- [外部ライブラリ](#外部ライブラリ)
+  - [CherryPy](#cherrypy)
+  - [BriCA V1](#brica-v1)
 
 アーキテクチャ全体の概要図はCacooで公開されている[クラス図](https://cacoo.com/diagrams/pGPQcTQwVsE5rTwE)を参照してください。
 
