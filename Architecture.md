@@ -17,7 +17,7 @@ LIS2017に構成は以下のようになっています：
 ## クラス図
 アーキテクチャ全体の概要図はCacooで公開されている[クラス図](https://cacoo.com/diagrams/pGPQcTQwVsE5rTwE)を参照してください。
 
-![クラス図](https://ibb.co/gBqcev)
+![クラス図](https://preview.ibb.co/fdE3Kv/Class_Diagram.png)
 
 
 ## Unity
