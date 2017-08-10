@@ -60,19 +60,33 @@ Cognitiveモジュール内では認知アーキテクチャの各要素が定�
 
 modelsの中には今回のWBRAで必要となる要素がBriCAのComponentとして定義されています。
 
-- VVCComponent 腹側視覚野のモデル、内部にCNNを用いた特徴抽出器を持つ
-- BGComponent 大脳基底核のモデル、内部にQ-Networkを持つ
-- UBComponent 海馬のモデル、内部にExperienceを持つ　注： Umataro Box (アトムの開発者で海馬の研究者でも合った天満午太郎より)
-- FLComponent 前頭葉のモデル、アクションと報酬の制御を行う
+- VVCComponent
+  - 腹側視覚野のモデル、内部にCNNを用いた特徴抽出器を持つ
+- BGComponent
+  - 大脳基底核のモデル、内部にQ-Networkを持つ
+- UBComponent
+  - 海馬のモデル、内部にExperienceを持つ
+  - Umataro Box (アトムの開発者で海馬の研究者でも合った天満午太郎より)
+- FLComponent
+  - 前頭葉のモデル、アクションと報酬の制御を行う
 
 これらの結合などの定義は[WBRAの定義ファイル](https://github.com/wbap/lis2017/blob/develop/agent/config/WholeBrainReferenceArchitecture.json)に書かれており、interpreterに記述されたBriCA言語インタプリタを用いて実体化されます。
 
 ### ML
 認知アーキテクチャの要素の実装となる機械学習アルゴリズムが含まれています。
 
+- CnnFeatureExtractor
+  - 特徴抽出用の学習済みCNN
+- QNet
+  - 強化学習用の標準的なQ-Network
+- Experience
+  - 実装すべき海馬の機能を持つ学習器
+
+今回ハッカソン参加者の皆さまにはExperienceの実装を改変しUnity環境中のタスクに挑戦して頂きます。
+
 ## 外部ライブラリ
 ### CherryPy
-HTTPサーバはCherryPyを用いて実装されています。
+HTTPサーバはCherryPyを用いて実装されています。[Unity](#unity)の項目で列挙されている４つのPOSTエンドポイントを実装しています。
 
-### BriCA1
-認知アーキテクチャの実行にはBriCA1を用います。
+### BriCA V1
+認知アーキテクチャの実行にはBriCA V1を用います。認知アーキテクチャをWBRAに基いて構成するためのラッパーとして用いています。
