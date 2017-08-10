@@ -7,8 +7,8 @@ LIS2017に構成は以下のようになっています：
   - [Task](#task)
   - [Environment](#environment)
 - [Python](#python)
-  - Cognitive (認知アーキテクチャ定義)
-  - ML (認知アーキテクチャ要素実装)
+  - [Cognitive](#cognitive) (認知アーキテクチャ定義)
+  - [ML](#ml) (認知アーキテクチャ要素実装)
 
 アーキテクチャ全体の概要図はCacooで公開されている[クラス図](https://cacoo.com/diagrams/pGPQcTQwVsE5rTwE)を参照してください。
 
