@@ -19,7 +19,6 @@ LIS2017に構成は以下のようになっています：
 
 ![クラス図](https://preview.ibb.co/fdE3Kv/Class_Diagram.png)
 
-
 ## Unity
 LIS2017ではレガシー同様にUnityを学習環境に用います。Unityのシーン内のエージェントがHTTPのクライアントを持っておりそれがPythonスクリプトのサーバと接続し通信を行います。Unityから送信されるHTTPリクエストは以下の4パターンが存在します。
 1. POST /create/:id `:id`という名前のエージェントを作成します。
