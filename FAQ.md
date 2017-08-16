@@ -1,7 +1,16 @@
 # FAQ
 
-* そもそも Unity が起動できない: 最新のバージョンにアップデートしてください
-* エージェントが動かない: Assets/Scene 配下で、起動中のタスクをクリック -> Hierarchy タブ(左上)で Environment/Agent を選択 -> Inspector(右) の AgentController にて ManualOverride のチェックを外してください。
-* 何かエラーが出た: ログを確認してください。
-
-
+<details>
+  <summary>そもそも Unity が起動できない</summary>
+  最新のバージョンにアップデートしてください
+</details>
+<details>
+  <summary>エージェントが動かない</summary>
+Assets/Scene 配下で、起動中のタスクをクリック<br>
+-> Hierarchy タブ(左上)で Environment/Agent を選択<br> 
+-> Inspector(右) の AgentController にて ManualOverride のチェックを外してください。
+</details>
+<details>
+<summary>エラーが出た</summary>
+ログを確認してください。エラーが発生した箇所から原因を特定してください。
+</details>
