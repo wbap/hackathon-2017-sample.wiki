@@ -16,6 +16,7 @@
 - Unity を起動する
 - Open -> git clone したディレクトリ配下の environment を選択
 > Mac の場合、"Opening Project in Non-Matching Editor Installation"と言われても、「Continue」を押下
+- Assets/Scene 配下の StartUp をクリック
 - エディタ上部の「▶︎」ボタンを押下
 
 これで学習が始まるハズ!
