@@ -67,7 +67,7 @@ Environmentではタスクの実行や分岐などを行います。Success()/Fa
 ### Cognitive
 Cognitiveモジュール内では認知アーキテクチャの各要素が定義されており、BriCAに対応したComponentを定義するmodels、WBRA定義ファイルに基いてエージェントを組み上げるinterpreter、組み上がったAgentに対して学習や実行などの動作を発行するserviceという三つに分割されています。
 
-modelsの中には今回のWBRAで必要となる要素がBriCAのComponentとして定義されています。
+moduleの中には今回のWBRAで必要となる要素がBriCAのComponentとして定義されています。
 
 - VVCComponent
   - 腹側視覚野のモデル、内部にCNNを用いた特徴抽出器を持つ
