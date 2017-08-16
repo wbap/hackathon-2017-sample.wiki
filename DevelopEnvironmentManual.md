@@ -44,15 +44,11 @@ FROM gcr.io/tensorflow/tensorflow
 
 RUN apt update && apt install -y wget && apt install -y git && cd ~ && \
     git clone https://github.com/{自分のリポジトリ}/lis2017.git && \
-    wget https://github.com//lis/archive/lisver2.zip && unzip lisver2.zip && rm lisver2.zip && \
-    pip install -r lis-lisver2/python-agent/requirements.txt && \
-    wget https://github.com/kiyomaro927/bicamon/archive/master.zip && unzip master.zip && rm master.zip && \
-    pip install -r bicamon-master/requirements.txt && \
-    wget https://github.com/wbap/BriCA1/archive/master.zip && unzip master.zip && rm master.zip && \
-    pip install BriCA1-master/python/ && \
-    wget http://download.unity3d.com/download_unity/linux/unity-editor-installer-5.3.4f1+20160317.sh && \
-    yes "" | bash unity-editor-installer-5.3.4f1+20160317.sh && \
-    rm unity-editor-installer-5.3.4f1+20160317.sh
+    pip install -r lis2017/agent/requirements.txt && \
+    git clone https://github.com/kiyomaro927/bicamon.git && \
+    pip install -r bicamon/requirements.txt && \
+    wget https://github.com/wbap/BriCA1/archive/devel.zip && devel.zip && rm devel.zip && \
+    pip install BriCA1-devel/python/ 
 ```
 - `docker login` を実行。
 - `docker build -t wbaihackthon2017 {Dockerfileを配置したディレクトリ}` を実行。
