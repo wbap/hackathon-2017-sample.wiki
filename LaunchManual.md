@@ -1,13 +1,15 @@
 # プログラムの起動手順
 
+「Agent の起動」->「Unity タスクの起動」の順番で実行してください。
+
 ## Agent の起動
 - Terminal を開く
 - git clone したディレクトリへ移動
 - `cd agent`
-- `ls`: server.py が存在することを確認
-- agent サーバを起動: `python server.py`
+- `ls` コマンドで server.py が存在することを確認
+- `python server.py` コマンドでagent サーバを起動:
 - 以下のログが表示されるまでまつ
-> INFO loading... /Users/sakainaoyuki/projects/lis2017/agent/model/alexnet_feature_extractor.pickle
+> INFO loading... {git clone したディレクトリ}/agent/model/alexnet_feature_extractor.pickle
 > INFO done
 
 ## Unity タスクの起動
@@ -33,5 +35,5 @@
 - outbound.log:  認知アーキテクチャの各モジュールからの出力/戻り値
 - application.log: その他の処理のログ
 
-tail -f {ファイル名}
-で実行状況を確認してください。 
+`tail -f {ファイル名}`
+などでログを確認してください。 
