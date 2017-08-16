@@ -32,7 +32,28 @@ https://github.com/wbap/lis2017
 
 ## Python 環境の構築
 
-### Docker編
+### PyCharm を使う場合
+
+- PyCharm を開く
+- GitHub からダウンロードしたディレクトリを開く
+- agent ディレクトリを右クリック->Mark Directory As を選択->Source Root をクリック
+
+- PyCharm->Preferenceを選択
+- Project: xxx -> Project Interpreter を押下
+- 「...」ボタンを押下
+
+- Create Virtual Env を押下
+- Python 2.7 から「wbai2017」環境を作成
+
+- Terminal を開く
+- workon wbai2017 で環境を切り替える
+> うまくいかなかったら virtualenv をインストール
+`sudo easy_install virtualenv`
+- GitHub より clone した agent ディレクトリへ移動
+- 必要なライブラリをインストール 
+`pip install -r requirements.txt`
+
+### Docker を使う場合
 
 - 下記ページから Docker をダウンロードし、インストール
 https://www.docker.com/community-edition#/download
@@ -63,24 +84,3 @@ RUN apt update && apt install -y wget && apt install -y git && cd ~ && \
 参考文献はこちら
 
 https://www.slideshare.net/zembutsu/introduction-to-docker-management-and-operations-basic
-
-### PyCharm編
-
-- PyCharm を開く
-- GitHub からダウンロードしたディレクトリを開く
-- agent ディレクトリを右クリック->Mark Directory As を選択->Source Root をクリック
-
-- PyCharm->Preferenceを選択
-- Project: xxx -> Project Interpreter を押下
-- 「...」ボタンを押下
-
-- Create Virtual Env を押下
-- Python 2.7 から「wbai2017」環境を作成
-
-- Terminal を開く
-- workon wbai2017 で環境を切り替える
-> うまくいかなかったら virtualenv をインストール
-`sudo easy_install virtualenv`
-- GitHub より clone した agent ディレクトリへ移動
-- 必要なライブラリをインストール 
-`pip install -r requirements.txt`
