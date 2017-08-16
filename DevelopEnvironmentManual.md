@@ -28,11 +28,13 @@ https://github.com/wbap/lis2017
 ### ローカル PC へ clone
 - Terminal を開く
 - ダウンロードしたいディレクトリへ変更
-- 自分のリポジトリから git clone  `git clone https://github.com/{自分のリポジトリ}/lis2017.git`
+- 自分のリポジトリから git clone  `git clone https://github.com/{自分のアカウント}/lis2017.git`
 
 ## Python 環境の構築
 
 ### PyCharm を使う場合
+
+**PyCharm から仮想環境を作成**
 
 - PyCharm を開く
 - GitHub からダウンロードしたディレクトリを開く
@@ -45,6 +47,8 @@ https://github.com/wbap/lis2017
 - Create Virtual Env を押下
 - Python 2.7 から「wbai2017」環境を作成
 
+**仮想環境でライブラリをインストール**
+
 - Terminal を開く
 - workon wbai2017 で環境を切り替える
 > うまくいかなかったら virtualenv をインストール
@@ -52,6 +56,12 @@ https://github.com/wbap/lis2017
 - GitHub より clone した agent ディレクトリへ移動
 - 必要なライブラリをインストール 
 `pip install -r requirements.txt`
+
+- BriCA をインストールするためのディレクトリに移動
+- BriCA devel ブランチを git clone `git clone -b devel https://github.com/wbap/BriCA1.git`
+- クローンしたディレクトリに移動
+- `ls` コマンドで `setup.py` が存在することを確認
+- `pip install .` で BriCA をインストール
 
 ### Docker を使う場合
 
@@ -75,7 +85,7 @@ RUN apt update && apt install -y wget && apt install -y git && cd ~ && \
 - `docker build -t wbaihackthon2017 {Dockerfileを配置したディレクトリ}` を実行。
 - `docker images` で wbaihackathon2017 イメージが作成されたことを確認。
 - `docker ps -a` でまだコンテナが作成されていないことを確認。
-- `docker run -d -it wbaihackthon2017:latest bash` コマンドを実行。環境にログインすることを確認。
+- `docker run -d -it -v {ホストでgit clone したディレクトリ}:/root/lis2017 wbaihackthon2017:latest bash` コマンドを実行。環境にログインすることを確認。
 - `pip freeze` で Chainer などライブラリがインストールされていることを確認。
 - `exit` でコンテナからログアウト。
 - `docker ps -a` でまだコンテナが作成されたことを確認。
