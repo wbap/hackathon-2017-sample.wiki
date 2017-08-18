@@ -18,3 +18,8 @@ TODO: 書く
 <summary>エラーが出た</summary>
 ログを確認してください。エラーが発生した箇所から原因を特定してください。
 </details>
+<summary>特定のタスクだけ試したい</summary>
+-> Unity実行前にHierarchy タブ(左上)でStartup/GameObjectを選択<br>
+-> Inspector(右)のScene Namesで繰り返し行いたいタスクの数を指定
+-> Scene NamesのElement nにタスクの名前を入力
+</details>
