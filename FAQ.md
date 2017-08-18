@@ -21,6 +21,6 @@ TODO: 書く
 <details>
 <summary>特定のタスクだけ試したい</summary>
 -> Unity実行前にHierarchy タブ(左上)でStartup/GameObjectを選択<br>
--> Inspector(右)のScene Namesで繰り返し行いたいタスクの数を指定
+-> Inspector(右)のScene Namesで繰り返し行いたいタスクの数を指定<br>
 -> Scene NamesのElement nにタスクの名前を入力
 </details>
