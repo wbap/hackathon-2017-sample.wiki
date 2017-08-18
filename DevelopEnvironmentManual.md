@@ -73,20 +73,36 @@ https://www.docker.com/community-edition#/download
 ```
 FROM gcr.io/tensorflow/tensorflow
 
-RUN apt update && apt install -y wget && apt install -y git && cd ~ && \
-    git clone https://github.com/{自分のリポジトリ}/lis2017.git && \
+RUN apt update && apt install -y wget && apt install -y git && \
+    apt-get install -y libffi-dev libncurses5-dev openssl patch python-dev python-virtualenv libreadline6-dev libsqlite3-dev libbz2-dev && \
+    apt-get install -y libsqlite3-dev libbz2-dev libdb5.3-dev tk8.6-dev libncurses5-dev libssl-dev libgdbm-dev
+RUN cd ~ && \
+    wget https://www.python.org/ftp/python/2.7.10/Python-2.7.10.tgz && \
+    tar xfz Python-2.7.10.tgz && \
+    cd Python-2.7.10 && \
+    rm -rf /usr/lib/python2.7 && \
+    rm -rf /usr/local/lib/python2.7 && \
+    ./configure --prefix=/usr && \
+    make clean && \
+    make && \
+    make install
+RUN cd ~ && \
+    wget https://bootstrap.pypa.io/get-pip.py && \
+    python get-pip.py
+RUN cd ~ && \
+    git clone https://4f06927821e2d704c97d3ace9e943554f669320b:x-oauth-basic@github.com/wbap/lis2017.git && \
     pip install -r lis2017/agent/requirements.txt && \
     git clone https://github.com/kiyomaro927/bicamon.git && \
     pip install -r bicamon/requirements.txt && \
-    wget https://github.com/wbap/BriCA1/archive/devel.zip && devel.zip && rm devel.zip && \
-    pip install BriCA1-devel/python/ 
+    git clone -b devel https://github.com/wbap/BriCA1.git && \
+    pip install BriCA1/ 
 ```
 - `docker login` を実行。
 - `docker build -t wbaihackthon2017 {Dockerfileを配置したディレクトリ}` を実行。
 - `docker images` で wbaihackathon2017 イメージが作成されたことを確認。
 - `docker ps -a` でまだコンテナが作成されていないことを確認。
 - `docker run -d -it -v {ホストでgit clone したディレクトリ}:/root/lis2017 wbaihackthon2017:latest bash` コマンドを実行。環境にログインすることを確認。
-- `pip freeze` で Chainer などライブラリがインストールされていることを確認。
+- `pip freeze` で Chainer、BriCA などライブラリがインストールされていることを確認。
 - `exit` でコンテナからログアウト。
 - `docker ps -a` でまだコンテナが作成されたことを確認。
 - もう一度ログインする場合は `docker exec -it {コンテナID} bash`
