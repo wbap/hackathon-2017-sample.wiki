@@ -101,7 +101,7 @@ RUN cd ~ && \
 - `docker build -t wbaihackthon2017 {Dockerfileを配置したディレクトリ}` を実行。
 - `docker images` で wbaihackathon2017 イメージが作成されたことを確認。
 - `docker ps -a` でまだコンテナが作成されていないことを確認。
-- `docker run -d -it -v {ホストでgit clone したディレクトリ}:/root/hackathon-2017-sample wbaihackthon2017:latest init` コマンドを実行。
+- `docker run -d -it -v {ホストでgit clone したディレクトリ}:/root/hackathon-2017-sample -p 8765:8765 wbaihackthon2017:latest init` コマンドを実行。
 - `docker ps -a` でコンテナ ID を確認
 - `docker start {コンテナID}` で起動
 - `docker exec -it {コンテナID} bash` コンテナにログイン
