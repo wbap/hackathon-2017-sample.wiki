@@ -35,8 +35,8 @@
 - inbound.log: 認知アーキテクチャの各モジュールへの入力
 - outbound.log:  認知アーキテクチャの各モジュールからの出力/戻り値
 - application.log: その他の処理のログ
-- task_result.log: 各タスクをクリアするまでに要した失敗と成功の数の記録
-- episode_result.log: 各episode終了時までに要したステップ数と実時間の記録
+- task_result.log: 各タスクをクリアするまでに要した失敗と成功の数のログ
+- episode_result.log: 各episode終了時までに要したステップ数と実時間のログ
 
 `tail -f {ファイル名}`
 などでログを確認してください。 
