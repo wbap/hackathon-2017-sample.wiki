@@ -40,3 +40,5 @@
 
 `tail -f {ファイル名}`
 などでログを確認してください。 
+
+`task_result.log, episode_result.logはtool/plot_result.pyを実行することによって可視化されます。
