@@ -20,3 +20,7 @@ Assets/Scene 配下で、起動中のタスクをクリック<br>
 -> Inspector(右)のScene Namesで繰り返し行いたいタスクの数を指定<br>
 -> Scene NamesのElement nにタスクの名前を入力
 </details>
+<details>
+<summary>StartUpを実行してもエージェントが動かない</summary>
+-> Assets/Scenes配下のStarup.unityを選択し実行してください
+</details>
