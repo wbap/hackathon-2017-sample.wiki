@@ -22,5 +22,5 @@ Assets/Scene 配下で、起動中のタスクをクリック<br>
 </details>
 <details>
 <summary>StartUpを実行してもエージェントが動かない</summary>
--> Assets/Scenes配下のStarup.unityを選択し実行してください
+-> Assets/Scenes配下のStarupを選択し、実行してください
 </details>
