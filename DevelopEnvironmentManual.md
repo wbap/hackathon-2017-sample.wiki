@@ -90,22 +90,24 @@ RUN cd ~ && \
     wget https://bootstrap.pypa.io/get-pip.py && \
     python get-pip.py
 RUN cd ~ && \
-    git clone https://4f06927821e2d704c97d3ace9e943554f669320b:x-oauth-basic@github.com/wbap/lis2017.git && \
-    pip install -r lis2017/agent/requirements.txt && \
+    git clone https://4f06927821e2d704c97d3ace9e943554f669320b:x-oauth-basic@github.com/wbap/hackathon-2017-sample.git && \
+    pip install -r hackathon-2017-sample/agent/requirements.txt && \
     git clone https://github.com/kiyomaro927/bicamon.git && \
     pip install -r bicamon/requirements.txt && \
     git clone -b devel https://github.com/wbap/BriCA1.git && \
-    pip install BriCA1/ 
+    pip install BriCA1/
 ```
 - `docker login` を実行。
 - `docker build -t wbaihackthon2017 {Dockerfileを配置したディレクトリ}` を実行。
 - `docker images` で wbaihackathon2017 イメージが作成されたことを確認。
 - `docker ps -a` でまだコンテナが作成されていないことを確認。
-- `docker run -d -it -v {ホストでgit clone したディレクトリ}:/root/lis2017 wbaihackthon2017:latest bash` コマンドを実行。環境にログインすることを確認。
+- `docker run -d -it -v {ホストでgit clone したディレクトリ}:/root/hackathon-2017-sample wbaihackthon2017:latest init` コマンドを実行。
+- `docker ps -a` でコンテナ ID を確認
+- `docker start {コンテナID}` で起動
+- `docker exec -it {コンテナID} bash` コンテナにログイン
 - `pip freeze` で Chainer、BriCA などライブラリがインストールされていることを確認。
 - `exit` でコンテナからログアウト。
-- `docker ps -a` でまだコンテナが作成されたことを確認。
-- もう一度ログインする場合は `docker exec -it {コンテナID} bash`
+- コンテナを停止する場合は `docker stop {コンテナID}` でまだコンテナが作成されたことを確認。
 
 参考文献はこちら
 
