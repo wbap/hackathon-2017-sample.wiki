@@ -11,10 +11,6 @@ Assets/Scene 配下で、起動中のタスクをクリック<br>
 -> Inspector(右) の AgentController にて ManualOverride のチェックを外してください。
 </details>
 <details>
-  <summary>検証のために、自分の好きなタスクから起動したい</summary>
-TODO: 書く
-</details>
-<details>
 <summary>エラーが出た</summary>
 ログを確認してください。エラーが発生した箇所から原因を特定してください。
 </details>
