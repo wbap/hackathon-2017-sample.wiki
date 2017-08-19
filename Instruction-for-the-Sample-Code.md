@@ -1,6 +1,6 @@
 # Instruction for the Sample Code
 
-* [On this repository](https://github.com/wbap/lis2017/blob/develop/README.md)
+* [On this repository](OnThisRepository.en)
 * [Glossary](ProjectDictionary.en)
 * [Summary of Architecture](Architecture.en)
 * [Building Development Environment](DevelopEnvironmentManual.en)
