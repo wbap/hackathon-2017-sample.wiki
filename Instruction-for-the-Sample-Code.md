@@ -7,3 +7,5 @@
 * [How to Launch](LaunchManual.en)
 * [Updates for the Hackathon](ChangeScope.en)
 * [FAQ](FAQ.en)
+
+[日本語](Home)
