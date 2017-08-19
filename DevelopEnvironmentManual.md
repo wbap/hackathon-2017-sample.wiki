@@ -31,6 +31,9 @@ https://github.com/wbap/lis2017
 - 自分のリポジトリから git clone  `git clone https://github.com/{自分のアカウント}/lis2017.git`
 
 ## Python 環境の構築
+### Python のバージョン確認
+- Terminal で `python --version` を実行。
+- 2.7.12 以上、 3.x の場合、2.7.11 をインストール 
 
 ### PyCharm を使う場合
 
