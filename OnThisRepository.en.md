@@ -48,7 +48,7 @@ For more information, please refer to [How to Launch](LaunchManual.en).
 
 ## Inquiry
 
-Please inquire from [here](wbai-dev@googlegroups.com).
+Please inquire from [here](https://groups.google.com/forum/?hl=fr#!forum/wbai-dev).
 
 ## Licence
 
