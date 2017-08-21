@@ -8,7 +8,7 @@
   <summary>エージェントが動かない</summary>
 -> Unity実行前にHierarchy タブ(左上)でStartup/GameObjectを選択<br>
 -> Inspector(右)のManual Overrideのチェックボックスをクリックしチェックが入っているか確認してください<br>
-※Manual Overrideにチェックが入っているとエージェントはサーバーと通信しません
+※Manual Overrideにチェックが入っているとエージェントはサーバーと通信せず動きません
 </details>
 <details>
 <summary>手動でエージェントを動かしたい</summary>
