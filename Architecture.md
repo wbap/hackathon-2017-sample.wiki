@@ -85,8 +85,8 @@ moduleの中には今回のWBRAで必要となる要素がBriCAのComponentと�
 - V1Compnent
   - 視覚野にあたるComponent。環境から得られた画像(observation)をVCCに渡す。
 - MOComponent
-  - MotorOutputの略。BGで選択されたactionをFLを通して環境に返す。
-※クラスとしては定義していませんが、WBRA定義ファイルに記述しています。
+  - MotorOutputの略。BGで選択されたactionをFLを通して環境に返す。<br>
+※クラスとしては定義していませんが、WBRAの定義ファイルに記述しています。
 
 これらの結合などの定義は[WBRAの定義ファイル](https://github.com/wbap/lis2017/blob/develop/agent/config/WholeBrainReferenceArchitecture.json)に書かれており、interpreterに記述されたBriCA言語インタプリタを用いて実体化されます。
 
