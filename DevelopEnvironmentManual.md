@@ -4,7 +4,7 @@
 
 - 以下の URL を開く
 https://unity3d.com/jp/get-unity/download
-  - Ubuntuの方はこちら[https://forum.unity3d.com/threads/unity-on-linux-release-notes-and-known-issues.350256/]
+  - Ubuntuの方は[こちら](https://forum.unity3d.com/threads/unity-on-linux-release-notes-and-known-issues.350256/)の一番下のリンクから最新版をダウンロードしてください
 - Unity を選択・ダウンロードを押下
 - Personal Free セクションの「Try Free」を押下
 - 利用規約にかんする宣言をチェックし、自分の OS のイメージをダウンロード
