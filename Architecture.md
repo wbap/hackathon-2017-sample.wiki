@@ -79,6 +79,14 @@ moduleの中には今回のWBRAで必要となる要素がBriCAのComponentと�
 - FLComponent
   - 前頭葉のモデル、アクションと報酬の制御を行う
 
+また，上記のComponentに対して環境とインタラクションを行うためのComponentとして以下を定義しています．
+- RBComponent
+  - RewardBoxの略。環境から得られた報酬をFLとBGに渡します。
+- V1Compnent
+  - 視覚野にあたるComponent。環境から得られた画像(observation)をVCCに渡す。
+- MOComponent
+  - MotorOutputの略。BGで選択されたactionをFLを通して環境に返す。
+
 これらの結合などの定義は[WBRAの定義ファイル](https://github.com/wbap/lis2017/blob/develop/agent/config/WholeBrainReferenceArchitecture.json)に書かれており、interpreterに記述されたBriCA言語インタプリタを用いて実体化されます。
 
 ### ML
