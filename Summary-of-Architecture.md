@@ -1,6 +1,6 @@
 # Summary of Architecture
 
-The structure of this page:
+The structure of this repository:
 - [Unity](#unity)
   - [Agent](#agent)
   - [Task](#task)
