@@ -26,11 +26,11 @@ AI agent uses brain-inspired cognitive architecture (written in BriCA language).
 
 The modules of the brain-inspired cognitive architecture are implemented with machine learning algorithms.
 
-For more information, please refer to [アーキテクチャの概要](https://github.com/wbap/lis2017/wiki/Architecture).
+For more information, please refer to [Summary of Architecture](Architecture.en).
 
 ## Demo
 
-Please refer to the following picture for launching the Agent and the Unity Environment.
+See the following picture for launching the Agent and the Unity Environment.
 
 ![動画キャプチャ](https://github.com/wbap/lis2017/raw/image/images/demo_capture.gif)
 
@@ -40,16 +40,15 @@ The latest version of Unity (as of August 2017) and Python 2.7.11
 
 ## Install
 
-For more information, please refer to [開発Environmentの構築手順](https://github.com/wbap/lis2017/wiki/DevelopEnvironmentManual).
+For more information, please refer to [Building Development Environment](DevelopEnvironmentManual.en).
 
 ## Usage
 
-For more information, please refer to [プログラムの起動手順](https://github.com/wbap/lis2017/wiki/LaunchManual).
-
+For more information, please refer to [How to Launch](LaunchManual.en).
 
 ## Inquiry
 
-Please inquire from [こちら](https://wba-initiative.org/join-sig-wba/).
+Please inquire from [here](wbai-dev@googlegroups.com).
 
 ## Licence
 
