@@ -79,7 +79,7 @@ moduleの中には今回のWBRAで必要となる要素がBriCAのComponentと�
 - FLComponent
   - 前頭葉のモデル、アクションと報酬の制御を行う
 
-また，上記のComponentに対して環境とインタラクションを行うためのComponentとして以下を定義しています．
+また，上記のComponentに対して環境とインタラクションを行うための入出力Componentとして以下を定義しています．
 - RBComponent
   - RewardBoxの略。環境から得られた報酬をFLとBGに渡します。
 - V1Compnent
