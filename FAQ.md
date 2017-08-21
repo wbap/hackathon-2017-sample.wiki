@@ -6,9 +6,14 @@
 </details>
 <details>
   <summary>エージェントが動かない</summary>
-Assets/Scene 配下で、起動中のタスクをクリック<br>
--> Hierarchy タブ(左上)で Environment/Agent を選択<br> 
--> Inspector(右) の AgentController にて ManualOverride のチェックを外してください。
+-> Unity実行前にHierarchy タブ(左上)でStartup/GameObjectを選択<br>
+-> Inspector(右)のManual Overrideのチェックボックスをクリックしチェックが入っているか確認してください<br>
+※Manual Overrideにチェックが入っているとエージェントはサーバーと通信しません
+</details>
+<details>
+<summary>手動でエージェントを動かしたい</summary>
+-> Unity実行前にHierarchy タブ(左上)でStartup/GameObjectを選択<br>
+-> Inspector(右)のManual Overrideのチェックボックスをクリックしチェックを入れる<br>
 </details>
 <details>
 <summary>エラーが出た</summary>
