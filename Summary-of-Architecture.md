@@ -32,3 +32,27 @@ The Agent object within the Environment object of a scene has the following elem
 - AgentSensor sensor
 - AgentController controller
 - AgentBehaviour behaviour
+
+AgentSensor recieves images from the cameras tied to Agent.
+By default, an RGB camera and depth camera are equipped.
+
+AgentController controls Agent. 
+Depending on the value of the action returned from the server, it performs three types of actions: "0": right turn, "1": left turn, "2": straight ahead; if the `ManualOverride` option is enabled, you can make it turn left and right with the left and right arrow keys and go straight with the up arrow key.
+
+Agent behavior is defined in AgentBehaviour. It is in fact an HTTP client.  It sends a Create request to the server when a scene is initialized. After that, it sends a Step request for every frame unless being called, and if Action is returned from the server, calls AgentController based on that action to move Agent.
+
+### Task
+A class inheriting the Task class is implemented to define a task for each scene.
+A subclass of Task must override the following:
+- Name() to return the current task name
+- Next() to return the next scene name
+- Success() to tell if the task has been successful
+- Failure() to tell if the task ended in a failure
+- Done(int, int) to tell the end of the task
+
+Task has Agent as a member variable and the following can be defined as needed:
+- Initialize()
+- OnRewardCollision() to process collision with reward
+- Punishment() to issue negative reward for each frame
+
+### Environment
