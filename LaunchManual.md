@@ -2,6 +2,12 @@
 
 「Agent の起動」->「Unity タスクの起動」の順番で実行してください。
 
+## 初回起動(ubuntu, mac)
+- Terminal を開く
+- git clone したディレクトリへ移動
+- `sh fetch.sh`
+- .caffemodelがダウンロードされるまで待ち、確認
+
 ## Agent の起動
 - Terminal を開く
 - git clone したディレクトリへ移動
