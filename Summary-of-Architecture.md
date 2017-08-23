@@ -56,3 +56,7 @@ Task has Agent as a member variable and the following can be defined as needed:
 - Punishment() to issue negative reward for each frame
 
 ### Environment
+In Environment, task execution, branching, etc. are performed. It retains the numbers of success and failure to pass them to Done (int, int), and if true returns, it switches to the scene defined by Next ().
+
+## Python
+### Cognitive
