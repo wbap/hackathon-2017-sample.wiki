@@ -87,3 +87,28 @@ The following are defined as I/O components with the environment.
 The connections among them are defined in [the WBRA definition file](https://github.com/wbap/lis2017/blob/develop/agent/config/WholeBrainReferenceArchitecture.json) to be instantiated by BriCA Language Interpreter.
 
 ### ML
+Machine learning algorithms are implemented for the cognitive architecture.
+
+- CnnFeatureExtractor
+  - Pre-trained CNN for image feature extraction
+- QNet
+  - Standard Q-Network for reinforcement learning
+- Experience
+  - Hippocampal model to be modified in the hackathon
+
+Hackasson participants are required to change the implementation of Experience to take on tasks in the Unity environment. The prescribed task can be solved by implementing functions of Hippocampus.
+To Experience, the following information is given:
+- Current state
+- Previous state
+- Current reward
+- Last action
+- Odometry (option)
+
+As a state, an image from the RGB camera and another from the depth camera are given.
+
+## External Library
+### CherryPy
+The HTTP server is implemented with CherryPy, with four endpoints listed in [Unity](#unity).
+
+### BriCA V1
+Cognitive architecture runs with [BriCA V1](https://github.com/wbap/BriCA1/tree/devel), used as a wrapper to construct it based on WBRA.
