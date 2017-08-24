@@ -60,4 +60,18 @@ In Environment, task execution, branching, etc. are performed. It retains the nu
 
 ## Python
 ### Cognitive
-In the Cognitive module, elements of the cognitive architecture are defined; including models defining BriCA Components, an interpreter to build an Agent based on the WBRA definition file, and a service issuing actions such as learning and execution for the Agent.
+In the Cognitive package, elements of the cognitive architecture are defined; including modules defining BriCA Components, an interpreter to build an Agent based on the WBRA definition file, and a service issuing actions such as learning and execution for the Agent.
+
+In cognitive.module, elements required for WBRA are defined as BriCA Components.
+
+- VVCComponent
+  - A model of ventral visual cortex with a feature extractor implemented as CNN
+- BGComponent
+  - A model of the Basal Ganglia with Q-Network
+- UBComponent
+  - A model of Hippocampus with the Experience class implementing replay
+  - Umataro Box (after Tenma Umataro, the creator of AstroBoy and a Hippocampus researcher)
+- FLComponent
+  - A model of Frontal Lobe, controlling action and rewards
+
+
