@@ -75,7 +75,7 @@ module の中には今回のWBRAで必要となる要素がBriCAのComponentと�
 - BGComponent
   - 大脳基底核のモデル、内部にQ-Networkを持つ
 - UBComponent
-  - 海馬のモデル、内部にExperienceを持つ
+  - 海馬のモデル、内部にExperienceクラスを持つ
   - Umataro Box (アトムの開発者で海馬の研究者でも合った天満午太郎より)
 - FLComponent
   - 前頭葉のモデル、アクションと報酬の制御を行う
