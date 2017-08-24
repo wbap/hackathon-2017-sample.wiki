@@ -74,4 +74,16 @@ In cognitive.module, elements required for WBRA are defined as BriCA Components.
 - FLComponent
   - A model of Frontal Lobe, controlling action and rewards
 
+The following are defined as I/O components with the environment.
+- RBComponent
+  - RB for Reward Box; passes rewards to FL and BG.
+- V1Compnent
+  - Primary visual cortex; passes images from the environment (observation) to VCC.
+- MOComponent
+  - MO for Motor Output; returns actions selected in BG to the environment via FL.
 
+※ RB, V1, and MOComponent are not defined as classes but described in the WBRA definition file.
+
+The connections among them are defined in [the WBRA definition file](https://github.com/wbap/lis2017/blob/develop/agent/config/WholeBrainReferenceArchitecture.json) to be instantiated by BriCA Language Interpreter.
+
+### ML
