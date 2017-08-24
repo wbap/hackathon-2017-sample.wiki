@@ -66,7 +66,7 @@ Environmentではタスクの実行や分岐などを行います。Success()/Fa
 
 ## Python
 ### Cognitive
-Cognitiveモジュール内では認知アーキテクチャの各要素が定義されており、BriCAに対応したComponentを定義するmodule、WBRA定義ファイルに基いてエージェントを組み上げるinterpreter、組み上がったAgentに対して学習や実行などの動作を発行するserviceという三つに分割されています。
+Cognitiveパッケージ内では認知アーキテクチャの各要素が定義されており、BriCAに対応したComponentを定義するmodule、WBRA定義ファイルに基いてエージェントを組み上げるinterpreter、組み上がったAgentに対して学習や実行などの動作を発行するserviceという三つに分割されています。
 
 module の中には今回のWBRAで必要となる要素がBriCAのComponentとして定義されています。
 
