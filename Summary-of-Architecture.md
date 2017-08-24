@@ -1,4 +1,4 @@
-The structure of this repository:
+The sample program contains the following modules:
 - [Unity](#unity)
   - [Agent](#agent)
   - [Task](#task)
@@ -6,10 +6,9 @@ The structure of this repository:
 - [Python](#python)
   - [Cognitive](#cognitive) (cognitive architecture definition)
   - [ML](#ml) (cognitive architecture module implementation)
-- [External Library](#ExternalLibrary)
+- [External Library](#external-library)
   - [CherryPy](#cherrypy)
   - [BriCA V1](#brica-v1)
-
 
 ## Class Diagram
 
