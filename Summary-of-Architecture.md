@@ -60,3 +60,4 @@ In Environment, task execution, branching, etc. are performed. It retains the nu
 
 ## Python
 ### Cognitive
+In the Cognitive module, elements of the cognitive architecture are defined; including models defining BriCA Components, an interpreter to build an Agent based on the WBRA definition file, and a service issuing actions such as learning and execution for the Agent.
