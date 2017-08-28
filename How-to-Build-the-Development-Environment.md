@@ -34,43 +34,43 @@ https://github.com/wbap/lis2017
 - `python --version` on Terminal
 - If not 2.7.11, install the version. 
 
-### When you use PyCharm
+### In case you use PyCharm
 
-**PyCharm から仮想環境を作成**
+** To build the virtual environment on PyCharm **
 
-- PyCharm を開く
-- GitHub からダウンロードしたディレクトリを開く
-- agent ディレクトリを右クリック->Mark Directory As を選択->Source Root をクリック
+- Open PyCharm
+- Open the directory to which the code was downloaded from GitHub
+- Right click the agent directory -> Select `Mark Directory As` -> Click `Source Root`
 
-- PyCharm->Preferenceを選択
-- Project: xxx -> Project Interpreter を押下
-- 「...」ボタンを押下
+- Select `PyCharm->Preference`
+- Press Project: xxx -> `Project Interpreter`
+- Press "..." button
 
-- Create Virtual Env を押下
-- Python 2.7 から「wbai2017」環境を作成
+- Press `Create Virtual Env`
+- Create "wbai2017" Environment for Python 2.7
 
-**仮想環境でライブラリをインストール**
+** Install libraries on the virtual environment **
 
-- Terminal を開く
-- workon wbai2017 で環境を切り替える
-> うまくいかなかったら virtualenv をインストール
+- Open Terminal
+- Switch environment with workon wbai2017
+> In case it does not work, install virtualenv
 `sudo easy_install virtualenv`
-- GitHub より clone した agent ディレクトリへ移動
-- 必要なライブラリをインストール 
+- Go to the cloned agent directory on GitHub
+- Install required libiraries 
 `pip install -r requirements.txt`
 
-- BriCA をインストールするためのディレクトリに移動
-- BriCA devel ブランチを git clone `git clone -b devel https://github.com/wbap/BriCA1.git`
-- クローンしたディレクトリに移動
-- `ls` コマンドで `setup.py` が存在することを確認
-- `pip install .` で BriCA をインストール
+- Go to the directory to which BriCA is installed
+- `git clone -b devel https://github.com/wbap/BriCA1.git`
+- Go to the cloned directory
+- Check if `setup.py` exists with the `ls` command 
+- Install BriCA with `pip install .`
 
-### Docker を使う場合
+### In case you use Docker
 
-- 下記ページから Docker をダウンロードし、インストール
+- Download Docker from the following page to install
 https://www.docker.com/community-edition#/download
-- Terminal を開く
-- 適当なディレクトリに下記のような Dockerfile を作成。**自分の github にフォークしたレポジトリにあわせて編集すること**。
+- Open Terminal
+- Create a Dockerfile (see below -- modify for your forked repository) in a working directory
 
 ```
 FROM gcr.io/tensorflow/tensorflow
@@ -99,18 +99,16 @@ RUN cd ~ && \
     git clone -b devel https://github.com/wbap/BriCA1.git && \
     pip install BriCA1/
 ```
-- `docker login` を実行。
-- `docker build -t wbaihackthon2017 {Dockerfileを配置したディレクトリ}` を実行。
-- `docker images` で wbaihackathon2017 イメージが作成されたことを確認。
-- `docker ps -a` でまだコンテナが作成されていないことを確認。
-- `docker run -d -it -v {ホストでgit clone したディレクトリ}:/root/hackathon-2017-sample -p 8765:8765 wbaihackthon2017:latest init` コマンドを実行。
-- `docker ps -a` でコンテナ ID を確認
-- `docker start {コンテナID}` で起動
-- `docker exec -it {コンテナID} bash` コンテナにログイン
-- `pip freeze` で Chainer、BriCA などライブラリがインストールされていることを確認。
-- `exit` でコンテナからログアウト。
-- コンテナを停止する場合は `docker stop {コンテナID}` でまだコンテナが作成されたことを確認。
+Execute the following:
 
-参考文献はこちら
-
-https://www.slideshare.net/zembutsu/introduction-to-docker-management-and-operations-basic
+- `docker login`
+- `docker build -t wbaihackthon2017 {Dockerfile directory}`
+- `docker images` (to check for a wbaihackathon2017 image)
+- `docker ps -a` (to check if the absence of the container)
+- `docker run -d -it -v {cloned directory on the host}:/root/hackathon-2017-sample -p 8765:8765 wbaihackthon2017:latest init`
+- `docker ps -a` (to check the container ID)
+- `docker start {container ID}`
+- `docker exec -it {container ID} bash` to log in the container
+- `pip freeze` (to check if libraries such as Chainer and BriCA have been installed).
+- `exit` (to log out)
+- To stop the container: `docker stop {container ID}`
