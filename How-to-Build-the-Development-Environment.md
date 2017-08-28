@@ -1,8 +1,8 @@
 ## Building the Unity Environment
 
 - Open the following URL:
-https://unity3d.com/jp/get-unity/download
-  - Ubuntu users: download the latest version from the bottom link [here](https://forum.unity3d.com/threads/unity-on-linux-release-notes-and-known-issues.350256/)
+https://unity3d.com/get-unity/download
+  - Ubuntu users: download the latest version from [here](https://forum.unity3d.com/threads/unity-on-linux-release-notes-and-known-issues.350256/) (at the bottom).
 - Select Unity and press Download
 - Press "Try Free" in the Personal Free section
 - Check the Terms of Service and download an image for your OS.
