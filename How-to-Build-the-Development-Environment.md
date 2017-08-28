@@ -8,33 +8,33 @@ https://unity3d.com/get-unity/download
 - Check the Terms of Service and download an image for your OS.
 - Click the downloaded file to install.
 
-## Python IDE の準備
+## Python IDE
 
-**すでに自分が利用しているIDEにこだわりがある人はスキップ**
+** Skip if you'd like to use your preferred IDE. **
 
-- 以下の URL を開き、ダウンロード
+- Download from the following URL:
 https://www.jetbrains.com/pycharm/
-- ダウンロードしたファイルを実行してインストール
+- Execute the downloaded file to install.
 
-## GitHub からサンプルコードを取得
+## Obtain the sample code from GitHub
 
-### 自分のGitHubアカウントへフォーク
-- ブラウザにて下記を押下
+### Fork to your own GitHub account
+- Go to the following repository:
 https://github.com/wbap/lis2017
-- 右上の Fork ボタンを押下
-- 自分のアカウントを押下
+- Press the Fork button (upper right)
+- Select your own account
 
-### ローカル PC へ clone
-- Terminal を開く
-- ダウンロードしたいディレクトリへ変更
-- 自分のリポジトリから git clone  `git clone https://github.com/{自分のアカウント}/lis2017.git`
+### Clone to your local PC
+- Open Terminal
+- Go to the directory to which you'd like to download the code
+- `git clone https://github.com/{your account}/lis2017.git`
 
-## Python 環境の構築
-### Python のバージョン確認
-- Terminal で `python --version` を実行。
-- 2.7.12 以上、 3.x の場合、2.7.11 をインストール 
+## Python Environment
+### Check the Python version
+- `python --version` on Terminal
+- If not 2.7.11, install the version. 
 
-### PyCharm を使う場合
+### When you use PyCharm
 
 **PyCharm から仮想環境を作成**
 
