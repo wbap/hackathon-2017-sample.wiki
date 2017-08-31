@@ -22,7 +22,7 @@
 - Open -> select the environment under the git clone directry
 > In case of Mac, press Continue despite the warning "Opening Project in Non-Matching Editor Installation"
 - Click StartUp under Assets/Scene
-- Press the '▶︎' button at the top of the editor screen
+- Press the ▶︎ button at the top of the editor screen
 
 This must lead to the learning!
 
