@@ -1,5 +1,3 @@
-# Instruction for the Sample Code
-
 * [On this repository](WBA-HACKATHON-2017-Sample-Code)
 * [Summary of Architecture](Summary-of-Architecture)
 * [Building Development Environment](How-to-Build-the-Development-Environment)
