@@ -6,6 +6,6 @@
 * [Building Development Environment](How-to-Build-the-Development-Environment)
 * [How to Launch](How-to-Launch)
 * [Updates for the Hackathon](ChangeScope.en)
-* [FAQ](FAQ.en)
+* [FAQ](FAQ-%5Ben%5D)
 
-[日本語](Home)
+[[日本語](Home)]
