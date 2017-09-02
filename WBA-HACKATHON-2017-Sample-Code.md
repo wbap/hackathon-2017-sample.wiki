@@ -1,6 +1,3 @@
-# WBA HACKATHON 2017 Sample
-====
-
 This repository houses the sample code for WBA Hackathon 2017.
 
 The code provides with the following functions:
