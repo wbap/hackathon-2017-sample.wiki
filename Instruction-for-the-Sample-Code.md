@@ -4,7 +4,7 @@
 * [Summary of Architecture](Summary-of-Architecture)
 * [Building Development Environment](How-to-Build-the-Development-Environment)
 * [How to Launch](How-to-Launch)
-* [Updates for the Hackathon](ChangeScope.en)
+* [Updates for the Hackathon](Updates-for-the-Hackathon)
 * [FAQ](FAQ-%5Ben%5D)
 
 [[日本語](Home)]
