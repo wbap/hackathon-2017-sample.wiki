@@ -7,3 +7,5 @@
 * [プログラムの起動手順](LaunchManual)
 * [ハッカソンにおける変更箇所](ChangeScope)
 * [FAQ](FAQ)
+
+[[English](Instruction-for-the-Sample-Code)]
