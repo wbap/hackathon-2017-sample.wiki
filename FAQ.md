@@ -7,7 +7,7 @@
 <details>
   <summary>エージェントが動かない</summary>
 -> Unity実行前にHierarchy タブ(左上)でStartup/GameObjectを選択<br>
--> Inspector(右)のManual Overrideのチェックボックスをクリックしチェックが入っているか確認してください<br>
+-> Inspector(右)のManual Overrideのチェックボックスにチェックが入っているか確認してください<br>
 ※Manual Overrideにチェックが入っているとエージェントはサーバーと通信せず動きません
 </details>
 <details>
@@ -20,10 +20,10 @@
 ログを確認してください。エラーが発生した箇所から原因を特定してください。
 </details>
 <details>
-<summary>特定のタスクだけ試したい</summary>
+<summary>特定のタスクを試したい</summary>
 -> Unity実行前にHierarchy タブ(左上)でStartup/GameObjectを選択<br>
--> Inspector(右)のScene Namesで繰り返し行いたいタスクの数を指定<br>
--> Scene NamesのElement nにタスクの名前を入力
+-> Inspector(右)のScene Namesで試したいタスクの数を指定<br>
+-> Scene NamesのElement nに試したいタスクの名前を入力
 </details>
 <details>
 <summary>StartUpを実行してもエージェントが動かない</summary>
