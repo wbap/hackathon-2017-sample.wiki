@@ -15,7 +15,7 @@ The Unity Environment offers three kinds of maze:
 - Cross Maze
 - Arrowhead Maze
 
-A maze may used for more than one task.
+A maze may be used for more than one task.
 
 ### AI Agent
 
