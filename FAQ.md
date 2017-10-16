@@ -1,5 +1,3 @@
-# FAQ
-
 <details>
   <summary>そもそも Unity が起動できない</summary>
   最新のバージョンにアップデートしてください
