@@ -27,3 +27,8 @@
 <summary>StartUpを実行してもエージェントが動かない</summary>
 -> Assets/Scenes配下のStarupを選択し、実行してください
 </details>
+<details>
+  <summary>Chainer をバージョンアップすると、起動時に CNN_FEATURE_EXTRACTOR 読込でエラーになる</summary>
+  CnnFeatureExtractor は chainer.links.caffe.caffe_function.CaffeFunction のラッパークラスです。
+　agent/model 配下の alexnet_feature_extractor.pickle を削除してください。
+</details>
