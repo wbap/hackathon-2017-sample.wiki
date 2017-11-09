@@ -32,3 +32,8 @@
   CnnFeatureExtractor は chainer.links.caffe.caffe_function.CaffeFunction のラッパークラスです。
 　agent/model 配下の alexnet_feature_extractor.pickle を削除してください。
 </details>
+<details>
+  <summary>１次元迷路のタスク7〜8.dで Game を選択し、display2 を表示したが、仕様とちがうように見える</summary>
+　実際にエージェントに送られる画像は Scene -> Agent -> EyeCamera -> RgbCamera を選択し、Scene 上で再生してください。
+　Camera Preview でエージェントが見る画像が表示されます。
+</details>
