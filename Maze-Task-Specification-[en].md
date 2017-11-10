@@ -70,49 +70,50 @@ TODO: Unity の画像を入れる
 | 8.c | The location where reward is given changes as in 6.  | - |
 | 8.d | Geometrical figures are shown at S as in 7. | - |
 
-## 十字迷路
+## Cross Maze
 
-### 形状
+### Form
 
-* 迷路の一辺（中央から奥の壁まで）の長さ：12m
-* 迷路幅：1m
-* 北東の方向に鉄塔
-* 南西の方向に山
+* Maze arm length (from the center to the end): 12m
+* Maze width: 1m
+* Tower in the north-east
+* Mountain in the south-west
+
 
 TODO: Unity の画像を入れる
 
-### タスクと検証したいこと
+### Tasks and their aims
 
-| No. | タスク | 検証したいこと |
+| No. | Tasks | Aims |
 | --- | ----- | ------------ |
-| 1 | S地点が壁奥にある。R地点が一箇所固定。S地点は3ヶ所あり、ランダムにスタート地点が決定する。 | 報酬の存在する位置を俯瞰的に把握することによって学習する（報酬の位置を相対的な位置関係で把握しない） | 
-| 2 | S地点が十字の真ん中にある。報酬は壁の奥3ヶ所にある。壁奥にある報酬を全て（3つとも）取る。 | すでに一度通った場所には報酬が存在しないことを学習する。 |
+| 1 | S is at the end of the arm.  An R is fixed. There are three Ss and the start location is randomly chosen. | To grasp reward location allocentrically rather than egocentrically | 
+| 2 | S is at the center of the cross. Rs locate at the ends of the arm. All rewards (3 of them) should be obtained. | To learn that there is no reward at the location already visited |
 
 TODO: タスク1 の Unity 画像を入れる
 
 TODO: タスク2 の Unity 画像を入れる
 
-## Arrow Head Maze
+## Arrow-head Maze
 
 ### Form
 
-* Sがスタート地点である
-* R地点で2秒待機すると報酬が与えられる。
-* R地点で報酬条件を満たした後、G地点に行くとエピソードが終了する。
-* ある任意のステップ数をこなしても条件を満たさない場合は、エピソードを打ち切り。
-* 真ん中の道は、最初は壁があるため、行けない
-* 下側ルートの方が短い
-* 下側を二等辺三角形、中央の角度は120度
+* S is the start location.
+* Reward is given at R having waiting for two seconds there R.
+* An episode ends having reached G after meeting the reward condition at R.
+* The episode is terminated unless the condition is not met after a certain number of steps.
+* The middle path cannot be passed at the beginning.
+* The bottom route is shorter.
+* The central bottom angle of the triangle: 120 degs.
 
 TODO: Unity 画像を入れる
 
-### タスクと検証したいこと
+### Tasks and their aims
 
-| No. | タスク | 検証したいこと |
+| No. | Tasks | Aims |
 | --- | ----- | ------------ |
-| 1 | 真ん中の道はなく、上周りか下回りでGへ行く。 | 1次元迷路と同じ条件で報酬を得て、最短距離（下周り）でG地点に到達することを学習する。 |
-| 2 | 壁が出てきて、下周りでGに行けなくなる | 最短距離が妨害されても、1次元迷路と同じ条件で報酬を得て、別の経路（上周り）で、G地点に到達することを学習する。 |
-| 3 | 真ん中の道ができる | 真ん中の道が最短距離でG地点に達成できるパスであることを認識し、1次元迷路と同じ条件で、（ゼロショットで）G地点に到達することができる。 |
+| 1 | No middle path so that G can be reached from above or below. | To learn to reach G via the shortest path while obtaining reward with the same condition as the linear maze |
+| 2 | A red wall appears and G becomes unreachable from below. | To learn to reach G via another path even the shortest path is blocked while obtaining reward with the same condition as the linear maze |
+| 3 | The middle path is formed. | To learn to reach G via the middle path as the new shortest path while obtaining reward with the same condition as the linear maze |
 
 TODO: タスク1 のUnity 画像を入れる
 
