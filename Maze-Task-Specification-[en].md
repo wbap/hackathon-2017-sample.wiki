@@ -1,77 +1,74 @@
 # Under Construction!
 # Background
-神経科学ではマウス実験では電極などをさして神経活動を観測します。実験の設定が重要になります。大きな方針としては、
+Tasks are designed to test the cognitive capabilities of a virtual mouse in certain terrains.  
+The tasks are set up according to:
+1. Cues for self-location
+1. Complexity of the terrain
+1. Gradual rise of difficulty in the same terrain
 
-1. 自分の位置を推定する手がかりがあること
-1. 地図の複雑さがレベル分けされていること
-1. 同じ地図のなかで課題の難易度を段階的にあげること
+### Cues for self-location
+Checkered walls and landmarks are placed as cues.
 
-を軸に迷路とタスクを作成しました。
+### Complexity of the terrain
+
+A linear maze, a cross maze, and an arrow-head maze are used as terrains.  
+In the cross maze, the start position is variable so that the mouse is not to follow the determined path.  
+The arrow-head maze is designed so that it cannot be mapped with regular triangles, for the grid cells in the brain represent regular triangles.
+
+### Gradual rise of difficulty in the same terrain
+
+In the linear maze, task difficulty varies.  
 
 
-### 自分の位置を推定する手がかりがあること
-
-手がかりにする材料として色違いの壁の模様と建物を配置しています。
-
-### 地図の複雑さがレベル分けされていること
-
-１次元迷路はシンプルな地図になります。
-１次元以上、２次元未満な迷路として十字迷路を用意しました。つねに方向を決めうちでたどることがないように、スタートを通路の奥のランダムな地点にしたり、中心でランダムな方角を向くようにしています。
-矢尻迷路では単純に正三角形でマッピングできないような構造を意図して作成しています。というのも、脳にはグリッドセル細胞(http://leading.lifesciencedb.jp/4-e001/ の格子細胞)があり、正三角形によって表現されているためです。
-
-### 同じ地図のなかで課題の難易度を段階的にあげること
-
-とくに１次元迷路で課題の難易度が変化するようにしました。単純に報酬を獲得しにいくものから始まり、最初は報酬が見えていないものの、緑色の模様の壁を通過すると報酬が出現するもの、皆が苦労していた緑の壁で２秒とどまると報酬が出現するもの、と段階的に課題のレベルがあがるようにしました。
-
-Reference: M Sato et al., eNeuro (2017)
+### Reference
+M Sato et al., eNeuro (2017)
 http://www.eneuro.org/content/4/3/ENEURO.0369-16.2017
 
-実際のマウスVR実験の様子を動画にしたもの
+Video of a mouse VR experiment:
 https://www.youtube.com/watch?v=uEM0a5utXGo
 
 # Specification
 
 ## Common Spec.
 
-* エージェントは 0.15 sec/step、{1m/step or ±10度回転/step} で移動する
-* Sがスタート地点である
-* エピソードが始まる
-* Gがゴール地点である
-* 一定条件を満たすと、次のエピソードへ進む
-* タスク3以降、Rである条件を満たすと、報酬がRとG地点で得られる。
-* タスク3以降、Rで条件を満たさないと、Gでも報酬が得られない。
+* The mouse agent moves at 0.15 sec/step {1m/step or ±10 deg./step}.
+* S is the start point for the episode.
+* G is the goal point.
+* The next episode begins if a certain condition is met.
+* After Task 2, if a certain condition is met at R, reward can be obtained at R and G.
+* Else a certain condition is met at R, reward cannot be obtained at G either.
 
 ## Linear Maze
 
 ### Form
 
-* 迷路全長：24m
-* S: 6, 4, 2, 4, 2, 4, 2 :G (m)
-* S: 白, 緑, 白, 緑, 白, 緑, 白: G
-* 迷路幅：1m
-* 壁の色
-  * 緑の壁：S地点とG地点の間に緑のチェック柄の壁が3ヶ所存在する
-  * 白の壁：白黒のチェック柄の壁が並んでいる
-* 壁外のランドマーク（山、鉄塔、ビル、ピラミッド）は、下図のように配置
+* Maze length: 24m
+  * S: 6, 4, 2, 4, 2, 4, 2 :G (m)
+  * S: White, Green, White, Green, White, Green, White: G
+* Maze width: 1m
+* Wall color
+  * Green wall: Green-black checkered wall (in 3 locations between S and G)
+  * White wall: White-black checkered wall
+* The landmarks (Mountain、Tower、Building) beyond the wall are the same as those in the video (Fig. Right).
 
 TODO: Unity の画像を入れる
 
-### タスクと検証したいこと
+### Tasks and their aims
 
-| No. | タスク | 検証したいこと |
+| No. | Tasks | Aims |
 | --- | ----- | ------------ |
-| 1 | 無条件で、G地点で報酬が与えられる。 | G地点に到達すると、報酬が得られることを学習する。 |
-| 2 | R地点（緑の壁）の通過時に（すぐにその場で）報酬が与えられる。その後、Gでも報酬が与えられる。 | G地点以外のR地点で報酬が得られることを学習する。 | 
-| 3 | R地点（中間の緑の壁）で2秒待機すると、R地点で報酬が与えられる。その後、Gでも報酬が与えられる。R地点で待機しないでG地点に到達しても何も（RでもGでも）報酬が得られない。 | R地点という特定の場所で2秒待機すると報酬が得られることを学習する。 |
-| 4 | R地点が別の場所に移動する。R地点がG地点に最も近い緑の壁へ移動する。報酬が得られる条件は3と同じ。 | 特定の報酬場所（R地点）が移動しても、報酬が出てくる条件（2秒待つ）が同じであることを学習する。 | 
-| 5 | R地点がS地点に最も近い緑の壁へ移動する。報酬が得られる条件は３と同じ | 特定の報酬場所（R地点）がさらに移動しても、報酬が出てくる条件（2秒待つ）が変わらないことを学習する。 |
-| 6 | 中間報酬が与えられる対象のエリアが毎回変化する。 | 4、5の課題を一般化することができる。 |
-| 7 | S地点で幾何学模様（○、△、□）をマウスエージェントに提示する。○の場合はG地点に最も近い緑の壁で2秒待機すると報酬が出る。△の場合は中間地点の緑の壁で2秒待機すると報酬が出る。□の場合は、S地点に最も近い緑の壁で2秒待つと報酬が出る。 | 提示する記号と場所に関連があることを学習する。報酬が出る条件に変化はないことを維持する。 |
-| 8.a-d 共通 | 壁の色が消失し、すべての壁が白と黒のチェック柄に統一される。 | 壁の色ではなく、迷路内にある特定の場所と報酬が関連づいていることを学習する。 |
-| 8.a | 元々中間地点の緑の壁だった所に2秒待機すると、その時点で報酬が得られる。その後、Gでも報酬が得られる。（4と同じ） | - |
-| 8.b | 報酬の得られる場所が移動する（5と同じ） | - |
-| 8.c | 報酬の得られる場所が、遠⇒中⇒近距離で移動する（6と同じ） | - |
-| 8.d | S地点で幾何学模様を見せる（7と同じ） | - |
+| 1 | Reward is unconditionally given at G. | To learn to get reward by reaching G |
+| 2 | Reward is given when passing R and afterward at G. | To learn to get reward by reaching R besides G | 
+| 3 | Reward is given at R having waiting for two seconds there and afterward at G.  Reward is not given if it does not wait at R (either at R nor G). | To learn to get reward after waiting for 2 seconds at R |
+| 4 | R moves to another location. R moves to the green wall closest to G. Reward condition is the same as 3. | To learn to get reward after waiting for 2 seconds at R even if its location changes | 
+| 5 | R moves to the green wall closest to S. Reward condition is the same as 4. | To learn to get reward after waiting for 2 seconds at R even if its location changes further |
+| 6 | The location where an interim reward is given changes each time. | To generalize the tasks 4 and 5 |
+| 7 | Geometrical figures  (○、△、□) are shown to the mouse agent at S. ○: Reward is given if it waits for 2 seconds at the green wall closest to G. △: Reward is given if it waits for 2 seconds at the green wall in the middle. □: Reward is given if it waits for 2 seconds at the green wall closest to S.| To learn the relation between the figures and locations; the condition for reward is the same. |
+| 8.a-d | All wall parts become white-black checkered. | To learn the relation between the location (not the color) and reward |
+| 8.a | If it waits for 2 seconds at a location that was a green wall in the middle, reward is given and afterwards at G (same as 4)  | - |
+| 8.b | The location where reward is given changes as in 5.  | - |
+| 8.c | The location where reward is given changes as in 6.  | - |
+| 8.d | Geometrical figures are shown at S as in 7. | - |
 
 ## 十字迷路
 
