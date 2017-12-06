@@ -53,7 +53,7 @@ https://www.youtube.com/watch?v=uEM0a5utXGo
   * 白の壁：白黒のチェック柄の壁が並んでいる
 * 壁外のランドマーク（山、鉄塔、ビル、ピラミッド）は、下図のように配置
 
-TODO: Unity の画像を入れる
+![ランドマークの配置](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/OneDimeMazeEnvironment.png)
 
 ### タスクと検証したいこと
 
@@ -81,7 +81,7 @@ TODO: Unity の画像を入れる
 * 北東の方向に鉄塔
 * 南西の方向に山
 
-TODO: Unity の画像を入れる
+![十字迷路ランドマークの配置](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/CrossMazeEnvironment.png)
 
 ### タスクと検証したいこと
 
@@ -90,9 +90,11 @@ TODO: Unity の画像を入れる
 | 1 | S地点が壁奥にある。R地点が一箇所固定。S地点は3ヶ所あり、ランダムにスタート地点が決定する。 | 報酬の存在する位置を俯瞰的に把握することによって学習する（報酬の位置を相対的な位置関係で把握しない） | 
 | 2 | S地点が十字の真ん中にある。報酬は壁の奥3ヶ所にある。壁奥にある報酬を全て（3つとも）取る。 | すでに一度通った場所には報酬が存在しないことを学習する。 |
 
-TODO: タスク1 の Unity 画像を入れる
+**タスク1**
+![タスク1](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/CrossMazeTask1.png)
 
-TODO: タスク2 の Unity 画像を入れる
+**タスク2**
+![タスク2](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/CrossMazeTask2.png)
 
 ## 矢尻迷路
 
@@ -106,7 +108,7 @@ TODO: タスク2 の Unity 画像を入れる
 * 下側ルートの方が短い
 * 下側を二等辺三角形、中央の角度は120度
 
-TODO: Unity 画像を入れる
+![矢尻迷路ランドマーク配置](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/ArrowMazeEnvironment.png)
 
 ### タスクと検証したいこと
 
@@ -116,8 +118,11 @@ TODO: Unity 画像を入れる
 | 2 | 壁が出てきて、下周りでGに行けなくなる | 最短距離が妨害されても、1次元迷路と同じ条件で報酬を得て、別の経路（上周り）で、G地点に到達することを学習する。 |
 | 3 | 真ん中の道ができる | 真ん中の道が最短距離でG地点に達成できるパスであることを認識し、1次元迷路と同じ条件で、（ゼロショットで）G地点に到達することができる。 |
 
-TODO: タスク1 のUnity 画像を入れる
+**タスク1**
+![矢尻迷路タスク1](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/ArrowMazeTask1.png)
 
-TODO: タスク2 のUnity 画像を入れる
+**タスク2**
+![矢尻迷路タスク2](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/ArrowMazeTask2.png)
 
-TODO: タスク3 のUnity 画像を入れる
+**タスク3**
+![矢尻迷路タスク3](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/ArrowMazeTask3.png)
