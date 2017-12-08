@@ -2,6 +2,7 @@
 
 * [このレポジトリについて](https://github.com/wbap/lis2017/blob/develop/README.md)
 * [課題の仕様](https://github.com/wbap/hackathon-2017-sample/wiki/MazeAndTaskSpecification)
+* [規約](https://github.com/wbap/hackathon-2017-sample/wiki/Regulation)
 * [用語集](ProjectDictionary)
 * [アーキテクチャの概要](Architecture)
 * [開発環境の構築手順](DevelopEnvironmentManual)
