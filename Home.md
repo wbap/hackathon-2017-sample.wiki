@@ -1,7 +1,7 @@
 # サンプルコードの説明
 
 * [このレポジトリについて](https://github.com/wbap/lis2017/blob/develop/README.md)
-* [課題の仕様](https://github.com/wbap/hackathon-2017-sample/wiki/MazeAndTaskSpecification)
+* [課題の仕様](https://github.com/wbap/hackathon-2017-sample/wiki/迷路タスク仕様)
 * [規約](https://github.com/wbap/hackathon-2017-sample/wiki/Regulation)
 * [用語集](ProjectDictionary)
 * [アーキテクチャの概要](Architecture)
