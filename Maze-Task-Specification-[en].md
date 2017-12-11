@@ -1,4 +1,3 @@
-# Under Construction!
 # Background
 Tasks are designed to test the cognitive capabilities of a virtual mouse in certain terrains.  
 The tasks are set up according to:
@@ -51,7 +50,7 @@ https://www.youtube.com/watch?v=uEM0a5utXGo
   * White wall: White-black checkered wall
 * The landmarks (Mountain、Tower、Building) beyond the wall are the same as those in the video (Fig. Right).
 
-TODO: Unity の画像を入れる
+![Linear Maze Placement](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/OneDimeMazeEnvironmentE.png)
 
 ### Tasks and their aims
 
@@ -79,8 +78,7 @@ TODO: Unity の画像を入れる
 * Tower in the north-east
 * Mountain in the south-west
 
-
-TODO: Unity の画像を入れる
+![Cross Maze Placement](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/CrossMazeEnvironmentE.png)
 
 ### Tasks and their aims
 
@@ -89,9 +87,12 @@ TODO: Unity の画像を入れる
 | 1 | S is at the end of the arm.  An R is fixed. There are three Ss and the start location is randomly chosen. | To grasp reward location allocentrically rather than egocentrically | 
 | 2 | S is at the center of the cross. Rs locate at the ends of the arm. All rewards (3 of them) should be obtained. | To learn that there is no reward at the location already visited |
 
-TODO: タスク1 の Unity 画像を入れる
+**Task 1**
+![Task 1](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/CrossMazeTask1E.png)
 
-TODO: タスク2 の Unity 画像を入れる
+**Task 2**
+![Task 2](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/CrossMazeTask2E.png)
+
 
 ## Arrow-head Maze
 
@@ -105,7 +106,8 @@ TODO: タスク2 の Unity 画像を入れる
 * The bottom route is shorter.
 * The central bottom angle of the triangle: 120 degs.
 
-TODO: Unity 画像を入れる
+![Arrow-head Maze Placement](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/ArrowMazeEnvironmentE.png)
+
 
 ### Tasks and their aims
 
@@ -115,8 +117,11 @@ TODO: Unity 画像を入れる
 | 2 | A red wall appears and G becomes unreachable from below. | To learn to reach G via another path even the shortest path is blocked while obtaining reward with the same condition as the linear maze |
 | 3 | The middle path is formed. | To learn to reach G via the middle path as the new shortest path while obtaining reward with the same condition as the linear maze |
 
-TODO: タスク1 のUnity 画像を入れる
+**Task 1**
+![Arrow-head Maze Task 1](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/ArrowMazeTask1E.png)
 
-TODO: タスク2 のUnity 画像を入れる
+**Task 2**
+![Arrow-head Maze Task 2](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/ArrowMazeTask2E.png)
 
-TODO: タスク3 のUnity 画像を入れる
+**Task 3**
+![Arrow-head Maze Task 3](https://raw.githubusercontent.com/wbap/hackathon-2017-sample/image/images/task_specification/ArrowMazeTask3E.png)
